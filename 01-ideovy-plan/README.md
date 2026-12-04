@@ -1,12 +1,12 @@
 # 🛠️ Ideový plán projektu
 
 ## 1. Formální název projektu
-**Garážovka**
+**Swap And Drive**
 
 ---
 
 ## 2. Marketingový úvodník
-Koupili jste zaprášený garážový nález s nefunkčním motorem? Žádný problém! **Garážovka** vám dává do rukou garáž, dílenský jeřáb a možnost provést kompletní "engine swap". Vyndáte starý motor z auta a nahradíte ho funkčním kusem. Zvolte správný modulární díl a zažijte radost z prvního úspěšného nastartování!
+Koupili jste zaprášený garážový nález s nefunkčním motorem? Žádný problém! **Swap and drive** vám dává do rukou garáž, dílenský jeřáb a možnost provést kompletní "engine swap". Vyndáte starý motor z auta a nahradíte ho funkčním kusem. Zvolte správný modulární díl a zažijte radost z prvního úspěšného nastartování! A násleně ho jděte projet.
 
 ---
 
@@ -14,13 +14,11 @@ Koupili jste zaprášený garážový nález s nefunkčním motorem? Žádný pr
 
 ### Core Gameplay a principy
 - **First-Person pohyb:** Volný pohyb po garáži a kolem auta z pohledu první osoby.
-- **Modulární výměna dílů (Aggregated Swapping):** Interakce probíhá na úrovni celých stavebních bloků. Hráč odpojuje a vyměňuje celé komponenty (např. celý motorový blok, převodovku, akumulátor, alternátor, startér nebo chladič) jako jeden celek.
-- **Rychlá diagnostika:** Přehledná kontrola stavu hlavních systémů – zjištění, zda je chyba v motoru, napájení nebo chlazení.
-- **Garážové vybavení:** Použití dílenského jeřábu na vytažení motoru, příprava náhradního dílu z palety či ponku a jeho následná zástavba.
+- **Modulární výměna dílů (Aggregated Swapping):** Interakce probíhá na úrovni celých stavebních bloků. Hráč odpojuje a vyměňuje celé komponenty (např. celý motorový blok, kolo) jako jeden celek.
+- **Garážové vybavení:** Použití dílenského jeřábu na vytažení motoru, příprava náhradního dílu.
 
 ### Cíle hráče
-1. **Hlavní cíl:** Úspěšně nahradit nefunkční motor funkčním kusem a auto poprvé nastartovat.
-2. **Vedlejší cíl:** Neožrat se.
+1. **Hlavní cíl:** Úspěšně nahradit nefunkční motor funkčním kusem a auto poprvé nastartovat. A jít se projet.
 
 ---
 
